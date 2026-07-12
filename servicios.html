@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Servicios</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <audio id="musica" loop>
+        <source src="musica.mp3" type="audio/mp3">
+    </audio>
+    <header class="menu">
+        <div class="logo">
+            <img src="logo.jpeg">
+            <div>
+                <h2>JHONY TAPARA</h2>
+                <p>Bartender Profesional</p>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="galeria.html">Galería</a>
+            <a href="reservas.php">Solicitudes</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <!-- TITULO -->
+    <section class="container mt-5">
+        <h1 class="titulo">
+            Nuestros Servicios
+        </h1>
+        <p class="text-center">
+            Brindamos atención profesional para eventos sociales,
+            empresariales y celebraciones especiales.
+        </p>
+    </section>
+    <!-- SERVICIO 1 -->
+    <section class="container mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="barman.png" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <h2>
+                    🍸 Bartender Profesional
+                </h2>
+                <p>
+                    Servicio especializado para bodas, cumpleaños,
+                    aniversarios, promociones y reuniones corporativas.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- SERVICIO 2 -->
+    <section class="container mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2>
+                    🎉 Eventos Especiales
+                </h2>
+                <p>
+                    Atención personalizada para eventos sociales,
+                    familiares y corporativos.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <img src="eventosespeciales.png" class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </section>
+    <!-- SERVICIO 3 -->
+    <section class="container mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="barramovil.png" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <h2>
+                    🥂 Barra Móvil
+                </h2>
+                <p>
+                    Implementación de barra móvil para celebraciones,
+                    recepciones y eventos privados.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- TABLA -->
+    <section class="container mt-5">
+        <h2 class="titulo">
+            Paquetes Referenciales
+        </h2>
+        <table class="table table-bordered table-striped">
+            <tr>
+                <th>Servicio</th>
+                <th>Modalidad</th>
+                <th>Atención</th>
+            </tr>
+            <tr>
+                <td>Bartender Profesional</td>
+                <td>Eventos Sociales</td>
+                <td>Personalizada</td>
+            </tr>
+            <tr>
+                <td>Barra Móvil</td>
+                <td>Eventos Privados</td>
+                <td>Completa</td>
+            </tr>
+            <tr>
+                <td>Cócteles Premium</td>
+                <td>Eventos Corporativos</td>
+                <td>Especializada</td>
+            </tr>
+        </table>
+        <div class="alert alert-warning mt-4">
+            La disponibilidad final dependerá de la fecha,
+            turno solicitado y evaluación del administrador.
+        </div>
+    </section>
+    <!-- PROCESO -->
+    <section class="container mt-5">
+        <h2 class="titulo">
+            Proceso de Atención
+        </h2>
+        <div class="row text-center">
+            <div class="col-md-3">
+                <h1>1️⃣</h1>
+                <p>
+                    Solicitud
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h1>2️⃣</h1>
+                <p>
+                    Evaluación
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h1>3️⃣</h1>
+                <p>
+                    Confirmación
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h1>4️⃣</h1>
+                <p>
+                    Evento
+                </p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="redes">
+            <a href="https://www.facebook.com/jhony.luis.3" target="_blank">
+                <img src="iconofacebook.png">
+            </a>
+            <a href="https://www.instagram.com/jhonytapara.barman/" target="_blank">
+                <img src="iconoinstagran.jpg">
+            </a>
+            <a href="https://www.tiktok.com/@jhony.tapara" target="_blank">
+                <img src="iconotiktok.png">
+            </a>
+            <a href="https://wa.me/51993994512" target="_blank">
+                <img src="iconowhatsapp.png">
+            </a>
+        </div>
+        <br>
+        <p>
+            WhatsApp: +51 993 994 512
+        </p>
+        <p>
+            © 2026 Jhony Tapara Bartender
+        </p>
+    </footer>
+    <script>
+        document.addEventListener("click", function () {
+            document.getElementById("musica").play();
+        }, { once: true });
+    </script>
+</body>
+
+</html>
